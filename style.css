@@ -1,0 +1,42 @@
+body{
+    background-color: aliceblue;
+}
+
+h1{
+    font-size: 40px;
+    color: darkblue;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+table{
+    width: 1000px;
+    border-collapse: collapse;
+    margin: 30px auto;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 12px;
+    border-spacing: 0;
+    overflow: hidden;
+    box-shadow: 12px;
+}
+
+th{
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+td{
+    border: 1px solid #f3f3f3;
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(odd){
+    background-color: white;
+}
+tr:hover{
+    background-color: rgb(105, 149, 214);
+}
+
